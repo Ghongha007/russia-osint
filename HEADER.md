@@ -4,6 +4,8 @@ Public records, open data, sanctions lists and tools for investigating stories a
 
 **{N} sources. Last full check: {CHECKED}.** {OK} loaded for us; {UNREACHABLE} could not be reached from our checker and are marked in the table. Many Russian government sites block or drop connections from outside Russia, and some aggregators and research sites block automated checks, so a source marked that way may still work for you, from a browser or from inside the country.
 
+Looking for another country? Pick it on the **[OSINT Globe](https://ghongha007.github.io/osint-globe/)** to find its list, or suggest one.
+
 ## How to read the tables
 
 - **Access** says what stands between you and the data: *Open* (nothing), *Free login*, *Captcha* (free, but a captcha on each search), *Paid*, or *Partly paid*.
