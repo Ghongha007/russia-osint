@@ -1780,5 +1780,16 @@
     "run_by": "classifikators.ru (private)",
     "status": "ok",
     "checked": "2026-11-19"
+  },
+  {
+    "category": "Companies and money",
+    "name": "KontragentPro",
+    "url": "https://kontragentpro.ru/",
+    "what": "See a Russian company's registration data, financial statements since 2011, bankruptcy notices, enforcement proceedings, state contracts and inspections on one page, with the source named for each block.",
+    "access": "open",
+    "run_by": "KontragentPro (private)",
+    "status": "ok",
+    "checked": "2026-12-29",
+    "note": "Opens from outside Russia without a VPN. In Russian. Aggregator: check key facts against the FNS original."
   }
 ]
