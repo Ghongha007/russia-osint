@@ -2,7 +2,7 @@
 
 Public records, open data, sanctions lists and tools for investigating stories about Russia. Every link was checked on the date shown beside it.
 
-**167 sources. Last full check: 2026-11-19.** 114 loaded for us; 53 could not be reached from our checker and are marked in the table. Many Russian government sites block or drop connections from outside Russia, and some aggregators and research sites block automated checks, so a source marked that way may still work for you, from a browser or from inside the country.
+**168 sources. Last full check: 2026-12-29.** 115 loaded for us; 53 could not be reached from our checker and are marked in the table. Many Russian government sites block or drop connections from outside Russia, and some aggregators and research sites block automated checks, so a source marked that way may still work for you, from a browser or from inside the country.
 
 Looking for another country? Pick it on the **[OSINT Globe](https://ghongha007.github.io/osint-globe/)** to find its list, or suggest one.
 
@@ -26,7 +26,7 @@ This list covers records about companies, government, courts, public spending, l
 
 ## Contents
 
-- [Companies and money](#companies-and-money) (19)
+- [Companies and money](#companies-and-money) (20)
 - [Sanctions and export controls](#sanctions-and-export-controls) (14)
 - [Courts and law](#courts-and-law) (15)
 - [Government, parliament and officials](#government-parliament-and-officials) (8)
@@ -55,6 +55,7 @@ This list covers records about companies, government, courts, public spending, l
 | [Federal Bailiffs enforcement database (FSSP)](https://fssp.gov.ru/iss/ip) | Check whether a company has open enforcement proceedings for unpaid debts, fines or court awards. *Use for companies; searching private individuals is outside this list's scope.* | Captcha | Federal Bailiffs Service (FSSP) | 2026-11-19 |
 | [Federal Customs Service trade statistics](https://customs.gov.ru/statistic) | Find headline foreign-trade figures published by the customs service. *Timed out from outside Russia; open from a browser, possibly from a Russian connection. URL confirmed by a Wayback Machine capture (July 2022). Detailed commodity and partner-country data has been restricted since 2022; use mirror statistics instead.* | Open | Federal Customs Service (FTS) | 2026-11-19 (not reachable from our checker) |
 | [Fedresurs (Unified Federal Register of Facts about Legal Entities)](https://fedresurs.ru/) | Find company notices on reorganisation, liquidation, net assets, leasing and pledges. *Timed out from outside Russia; open from a browser, possibly from a Russian connection. URL confirmed by a Wayback Machine capture (June 2025).* | Open | Interfax for the Ministry of Economic Development | 2026-11-19 (not reachable from our checker) |
+| [KontragentPro](https://kontragentpro.ru/) | See a Russian company's registration data, financial statements since 2011, bankruptcy notices, enforcement proceedings, state contracts and inspections on one page, with the source named for each block. *Opens from outside Russia without a VPN. In Russian. Aggregator: check key facts against the FNS original.* | Open | KontragentPro (private) | 2026-12-29 |
 | [Kontur.Focus](https://focus.kontur.ru/) | Check companies and their affiliations, arbitration cases, liens and enforcement proceedings, with a visual links map. *Timed out from outside Russia; open from a browser, possibly from a Russian connection. URL confirmed by a Wayback Machine capture (August 2026). Free trial available.* | Paid | SKB Kontur | 2026-11-19 (not reachable from our checker) |
 | [List-org](https://www.list-org.com/) | Look up companies, their founders, directors and financial statements, with search by director or founder name. *Returned 403 or a bot check to our checker; opens in a normal browser. Aggregator built on FNS and Rosstat data.* | Partly paid | List-org (private) | 2026-11-19 (not reachable from our checker) |
 | [Ministry of Justice NGO register](https://unro.minjust.ru/) | Search registered non-profits, including foundations and religious organisations, and their filed reports. *Timed out from outside Russia; open from a browser, possibly from a Russian connection. URL confirmed by a Wayback Machine capture (November 2024).* | Open | Ministry of Justice | 2026-11-19 (not reachable from our checker) |
